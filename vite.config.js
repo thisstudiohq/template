@@ -8,13 +8,13 @@ export default defineConfig({
   base: "./",
   resolve: {
     alias: {
-      "@": resolve(__dirname, "src"),
+      "@": resolve(import.meta.dirname, "src"),
     },
   },
   server: {
     host: "localhost",
     open: true,
-    port: 3000,
+    port: 1234,
   },
   build: {
     outDir: "dist",
